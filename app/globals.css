@@ -10,10 +10,7 @@
   --color-foreground: var(--foreground);
   --font-sans: 'Poppins', sans-serif;
   --font-mono: var(--font-geist-mono);
-}
-
-@utility gridTemplateColumns {
-  grid-template-columns: 70% 28%;
+  --grid-template-columns-70\/30: 70% 28%;
 }
 
 /* @media (prefers-color-scheme: dark) {
